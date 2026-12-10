@@ -3,11 +3,10 @@
         "CommuniGal Communication Ltd.": 4,
         "Danesco Trading Ltd.": 6,
         "DomainContext, Inc.": 2,
-        "Dynadot Inc": 20,
+        "Dynadot Inc": 22,
         "Eranet International Limited": 2,
         "GMO Internet Group, Inc. d/b/a Onamae.com": 10,
         "GMO Internet, Inc. d/b/a Onamae.com": 2,
-        "Go Daddy, LLC": 2,
         "GoDaddy.com, LLC": 4,
         "Hongkong Kouming International Limited": 2,
         "IONOS SE": 2,
@@ -27,11 +26,10 @@
         "CommuniGal Communication Ltd.": 5.128205128205129,
         "Danesco Trading Ltd.": 7.6923076923076925,
         "DomainContext, Inc.": 2.5641025641025643,
-        "Dynadot Inc": 25.641025641025642,
+        "Dynadot Inc": 28.205128205128204,
         "Eranet International Limited": 2.5641025641025643,
         "GMO Internet Group, Inc. d/b/a Onamae.com": 12.820512820512821,
         "GMO Internet, Inc. d/b/a Onamae.com": 2.5641025641025643,
-        "Go Daddy, LLC": 2.5641025641025643,
         "GoDaddy.com, LLC": 5.128205128205129,
         "Hongkong Kouming International Limited": 2.5641025641025643,
         "IONOS SE": 2.5641025641025643,
@@ -45,6 +43,6 @@
         "TLD Registrar Solutions Ltd": 2.5641025641025643,
         "Tucows Domains Inc.": 2.5641025641025643,
         "TurnCommerce, Inc. DBA NameBright.com": 2.5641025641025643,
-        "total": 100.00000000000004
+        "total": 100.00000000000006
     }
 }
