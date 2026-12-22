@@ -1,17 +1,17 @@
 {
-    "currently_under_test": false,
+    "currently_under_test": true,
     "days_until_next_test": 2,
     "end_datetime": "2026-12-21T16:29:09.188675",
     "end_epoch": 1797870549.188675,
     "name": "Bad_JAV_Sites",
-    "previous_end_datetime": "2026-12-20T13:26:59.884141",
-    "previous_end_epoch": 1797773219.884141,
-    "previous_start_datetime": "2026-12-20T12:44:10.912522",
-    "previous_start_epoch": 1797770650.912522,
+    "previous_end_datetime": "2026-12-21T16:29:09.188675",
+    "previous_end_epoch": 1797870549.188675,
+    "previous_start_datetime": "2026-12-21T15:55:49.927390",
+    "previous_start_epoch": 1797868549.92739,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "",
-    "start_datetime": "2026-12-21T15:55:49.927390",
-    "start_epoch": 1797868549.92739
+    "start_datetime": "2026-12-22T17:23:09.061607",
+    "start_epoch": 1797960189.061607
 }
