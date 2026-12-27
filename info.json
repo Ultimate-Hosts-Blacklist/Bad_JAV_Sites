@@ -1,8 +1,8 @@
 {
-    "currently_under_test": true,
+    "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2026-12-24T09:53:22.169683",
-    "end_epoch": 1798106002.169683,
+    "end_datetime": "2026-12-27T07:56:41.556343",
+    "end_epoch": 1798358201.556343,
     "name": "Bad_JAV_Sites",
     "previous_end_datetime": "2026-12-24T09:53:22.169683",
     "previous_end_epoch": 1798106002.169683,
